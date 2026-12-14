@@ -29,7 +29,7 @@ The project adheres to the **Layered (N-Tier) Architectural Pattern**, ensuring 
 
 ## 🗄️ Domain Model & Entity Relationships
 
-The data model connects the four primary business entities:
+The data model connects the four types of primary business entities:
 
 ```mermaid
 erDiagram
